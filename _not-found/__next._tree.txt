@@ -1,0 +1,5 @@
+:HL["/powersilk/_next/static/chunks/3nveobvn-9xch.css","style"]
+:HL["/powersilk/_next/static/chunks/0lz2i2-mq3aw6.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"P_ZOzmnrNBkhFPR1ivRga","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
